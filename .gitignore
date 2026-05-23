@@ -1,0 +1,26 @@
+# Markdown files (excluded as requested)
+*.md
+**/*.md
+
+# Maven build output
+target/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.bak
